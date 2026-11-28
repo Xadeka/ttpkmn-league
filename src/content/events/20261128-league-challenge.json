@@ -1,0 +1,27 @@
+{
+  "name": "November League Challenge",
+  "type": "League Challenge",
+  "date": "November 28, 2026",
+  "decklists": [
+    {
+      "placement": 1,
+      "playerName": "Kyle Pyykkonen",
+      "deckName": "Mega Excadrill ex"
+    },
+    {
+      "placement": 2,
+      "playerName": "John Le",
+      "deckName": "Greninja ex"
+    },
+    {
+      "placement": 3,
+      "playerName": "Kevin Toll",
+      "deckName": "Slowking"
+    },
+    {
+      "placement": 4,
+      "playerName": "Jack Merten",
+      "deckName": "Basic Box"
+    }
+  ]
+}
